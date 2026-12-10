@@ -10,4 +10,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1920-build-array-from-permutation](https://github.com/csbharathkumar29/Python/tree/main/1920-build-array-from-permutation/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0058-length-of-last-word](https://github.com/csbharathkumar29/Python/tree/main/0058-length-of-last-word/) | Easy |
 <!---LeetCode Topics End-->
