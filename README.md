@@ -4,6 +4,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/csbharathkumar29/Python/tree/main/0035-search-insert-position/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/csbharathkumar29/Python/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/csbharathkumar29/Python/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/csbharathkumar29/Python/tree/main/1672-richest-customer-wealth/) | Easy |
@@ -24,4 +25,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/csbharathkumar29/Python/tree/main/1672-richest-customer-wealth/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0035-search-insert-position](https://github.com/csbharathkumar29/Python/tree/main/0035-search-insert-position/) | Easy |
 <!---LeetCode Topics End-->
