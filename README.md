@@ -12,6 +12,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/csbharathkumar29/Python/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/csbharathkumar29/Python/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/csbharathkumar29/Python/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1726-tuple-with-same-product](https://github.com/csbharathkumar29/Python/tree/main/1726-tuple-with-same-product/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/csbharathkumar29/Python/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/csbharathkumar29/Python/tree/main/1929-concatenation-of-array/) | Easy |
 ## Simulation
@@ -41,6 +42,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/csbharathkumar29/Python/tree/main/0001-two-sum/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/csbharathkumar29/Python/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1726-tuple-with-same-product](https://github.com/csbharathkumar29/Python/tree/main/1726-tuple-with-same-product/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -58,4 +60,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1684-count-the-number-of-consistent-strings](https://github.com/csbharathkumar29/Python/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1726-tuple-with-same-product](https://github.com/csbharathkumar29/Python/tree/main/1726-tuple-with-same-product/) | Medium |
 <!---LeetCode Topics End-->
